@@ -1,0 +1,7 @@
+activation,metric,fidelity_weighted,fidelity_benign,fidelity_malignant,fidelity_unweighted
+relu,euclidean,1.0,1.0,1.0,1.0
+relu,cosine,1.0,1.0,1.0,1.0
+swish,euclidean,1.0,1.0,1.0,1.0
+swish,cosine,1.0,1.0,1.0,1.0
+tanh,euclidean,0.9912280701754386,1.0,0.9761904761904762,0.9880952380952381
+tanh,cosine,0.9912280701754386,1.0,0.9761904761904762,0.9880952380952381

@@ -1,0 +1,12 @@
+concept_id,intent_B,extent_size_A_fit,support_fraction_fit,dominant_nn_prediction,purity_wrt_nn_prediction_fit,p_malignant_given_concept_fit,lattice_layer
+17,"neuron_4>, neuron_5>, neuron_12>, neuron_14>",230,0.6318681318681318,Benign,1.0,0.0,1
+8,"neuron_1>, neuron_5>, neuron_12>, neuron_14>",231,0.6346153846153846,Benign,1.0,0.0,1
+15,"neuron_5>, neuron_12>, neuron_14>, neuron_16<=",230,0.6318681318681318,Benign,1.0,0.0,1
+148,"neuron_6>, neuron_8>, neuron_2<=, neuron_11<=",132,0.3626373626373626,Malignant,0.9924242424242424,0.9924242424242424,1
+122,"neuron_7>, neuron_8>, neuron_10>, neuron_2<=",134,0.36813186813186816,Malignant,0.9850746268656716,0.9850746268656716,1
+132,"neuron_8>, neuron_10>, neuron_2<=, neuron_15<=",133,0.36538461538461536,Malignant,0.9924812030075187,0.9924812030075187,1
+131,"neuron_6>, neuron_8>, neuron_10>, neuron_2<=",133,0.36538461538461536,Malignant,0.9849624060150376,0.9849624060150376,1
+5,"neuron_5>, neuron_12>, neuron_14>",232,0.6373626373626373,Benign,1.0,0.0,0
+138,"neuron_8>, neuron_2<=, neuron_11<=",133,0.36538461538461536,Malignant,0.9924812030075187,0.9924812030075187,0
+117,"neuron_8>, neuron_10>, neuron_2<=",135,0.3708791208791209,Malignant,0.9777777777777777,0.9777777777777777,0
+125,"neuron_10>, neuron_2<=, neuron_15<=",134,0.36813186813186816,Malignant,0.9850746268656716,0.9850746268656716,0

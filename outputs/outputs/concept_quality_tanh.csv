@@ -1,0 +1,31 @@
+﻿intent,extent_size_eval,purity_eval,majority_class_eval,selected_by_fit_purity
+"neuron_3>, neuron_5>, neuron_12>, neuron_14>",72,0.9861111111111112,0,0.9826839826839827
+"neuron_4>, neuron_5>, neuron_12>, neuron_14>",72,0.9861111111111112,0,0.9869565217391304
+"neuron_1>, neuron_5>, neuron_12>, neuron_14>",73,0.9726027397260274,0,0.9826839826839827
+"neuron_5>, neuron_12>, neuron_14>, neuron_16<=",72,0.9861111111111112,0,0.9869565217391304
+"neuron_5>, neuron_12>, neuron_14>, neuron_15>",73,0.9726027397260274,0,0.9868995633187773
+"neuron_5>, neuron_9>, neuron_12>, neuron_14>",73,0.9726027397260274,0,0.9868995633187773
+"neuron_1>, neuron_5>, neuron_14>, neuron_16<=",73,0.9726027397260274,0,0.9826086956521739
+"neuron_6>, neuron_8>, neuron_2<=, neuron_11<=",39,1.0,1,0.9924242424242424
+"neuron_7>, neuron_10>, neuron_2<=, neuron_4<=",40,1.0,1,0.9925373134328358
+"neuron_7>, neuron_8>, neuron_10>, neuron_2<=",40,1.0,1,0.9925373134328358
+"neuron_6>, neuron_10>, neuron_9<=, neuron_15<=",38,1.0,1,0.9924242424242424
+"neuron_7>, neuron_10>, neuron_9<=, neuron_15<=",39,1.0,1,1.0
+"neuron_8>, neuron_10>, neuron_2<=, neuron_15<=",39,1.0,1,0.9924812030075187
+"neuron_6>, neuron_7>, neuron_10>, neuron_15<=",38,1.0,1,1.0
+"neuron_6>, neuron_8>, neuron_10>, neuron_2<=",39,1.0,1,0.9849624060150376
+"neuron_5>, neuron_12>, neuron_14>",73,0.9726027397260274,0,0.9827586206896551
+"neuron_1>, neuron_5>, neuron_14>",74,0.9594594594594594,0,0.978448275862069
+"neuron_5>, neuron_14>, neuron_16<=",73,0.9726027397260274,0,0.9826839826839827
+"neuron_1>, neuron_14>, neuron_16<=",74,0.972972972972973,0,0.9783549783549783
+"neuron_1>, neuron_13>, neuron_6<=",73,0.9726027397260274,0,0.9867256637168141
+"neuron_6>, neuron_8>, neuron_2<=",40,1.0,1,0.9776119402985075
+"neuron_8>, neuron_2<=, neuron_11<=",39,1.0,1,0.9924812030075187
+"neuron_7>, neuron_10>, neuron_15<=",39,1.0,1,0.9925373134328358
+"neuron_10>, neuron_9<=, neuron_15<=",39,1.0,1,0.9924812030075187
+"neuron_8>, neuron_10>, neuron_2<=",40,1.0,1,0.9851851851851852
+"neuron_7>, neuron_10>, neuron_2<=",40,1.0,1,0.9851851851851852
+"neuron_6>, neuron_10>, neuron_9<=",40,0.975,1,0.9849624060150376
+"neuron_6>, neuron_10>, neuron_15<=",38,1.0,1,0.9924812030075187
+"neuron_10>, neuron_2<=, neuron_15<=",39,1.0,1,0.9850746268656716
+"neuron_6>, neuron_7>, neuron_10>",39,1.0,1,0.9924812030075187

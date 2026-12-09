@@ -1,0 +1,17 @@
+﻿activation,test_position,true_label,blackbox_prediction,class_name,predicted_probability,rank,feature_condition,lime_weight
+swish,0,0,0,Benign,0.9999743700027466,1,texture_worst <= 21.49,0.20901838825594884
+swish,0,0,0,Benign,0.9999743700027466,2,smoothness_worst > 0.15,-0.1833199327932612
+swish,0,0,0,Benign,0.9999743700027466,3,texture_mean <= 16.40,0.16429208534450185
+swish,0,0,0,Benign,0.9999743700027466,4,area_worst <= 513.98,0.15477792932798182
+swish,0,0,0,Benign,0.9999743700027466,5,perimeter_worst <= 83.89,0.13551192960448044
+swish,0,0,0,Benign,0.9999743700027466,6,radius_se <= 0.23,0.1309801852039933
+swish,0,0,0,Benign,0.9999743700027466,7,radius_worst <= 12.98,0.12521335508764653
+swish,0,0,0,Benign,0.9999743700027466,8,0.07 < concave points_worst <= 0.10,0.08766870366242663
+swish,1,1,1,Malignant,1.0,1,radius_se > 0.50,0.21808768433355277
+swish,1,1,1,Malignant,1.0,2,concave points_mean > 0.07,0.2006445000085581
+swish,1,1,1,Malignant,1.0,3,concavity_mean > 0.13,0.16660089490636915
+swish,1,1,1,Malignant,1.0,4,concavity_worst > 0.39,0.16123600678156602
+swish,1,1,1,Malignant,1.0,5,perimeter_mean > 105.90,0.15902170488694145
+swish,1,1,1,Malignant,1.0,6,area_mean > 806.27,0.1579528899989891
+swish,1,1,1,Malignant,1.0,7,area_se > 45.39,0.15676811878483002
+swish,1,1,1,Malignant,1.0,8,concave points_worst > 0.16,0.13882383549592647

@@ -1,0 +1,121 @@
+class,attribute,count_with_attribute,class_count_fit,p_attribute_given_class
+Benign,Low(radius_mean),140,228,0.6140350877192983
+Benign,High(radius_mean),30,228,0.13157894736842105
+Benign,Low(texture_mean),125,228,0.5482456140350878
+Benign,High(texture_mean),52,228,0.22807017543859648
+Benign,Low(perimeter_mean),139,228,0.6096491228070176
+Benign,High(perimeter_mean),28,228,0.12280701754385964
+Benign,Low(area_mean),139,228,0.6096491228070176
+Benign,High(area_mean),30,228,0.13157894736842105
+Benign,Low(smoothness_mean),122,228,0.5350877192982456
+Benign,High(smoothness_mean),66,228,0.2894736842105263
+Benign,Low(compactness_mean),135,228,0.5921052631578947
+Benign,High(compactness_mean),43,228,0.18859649122807018
+Benign,Low(concavity_mean),141,228,0.618421052631579
+Benign,High(concavity_mean),26,228,0.11403508771929824
+Benign,Low(concave points_mean),143,228,0.6271929824561403
+Benign,High(concave points_mean),21,228,0.09210526315789473
+Benign,Low(symmetry_mean),124,228,0.543859649122807
+Benign,High(symmetry_mean),66,228,0.2894736842105263
+Benign,Low(fractal_dimension_mean),94,228,0.41228070175438597
+Benign,High(fractal_dimension_mean),94,228,0.41228070175438597
+Benign,Low(radius_se),129,228,0.5657894736842105
+Benign,High(radius_se),41,228,0.17982456140350878
+Benign,Low(texture_se),92,228,0.40350877192982454
+Benign,High(texture_se),91,228,0.3991228070175439
+Benign,Low(perimeter_se),130,228,0.5701754385964912
+Benign,High(perimeter_se),39,228,0.17105263157894737
+Benign,Low(area_se),137,228,0.6008771929824561
+Benign,High(area_se),32,228,0.14035087719298245
+Benign,Low(smoothness_se),90,228,0.39473684210526316
+Benign,High(smoothness_se),97,228,0.42543859649122806
+Benign,Low(compactness_se),122,228,0.5350877192982456
+Benign,High(compactness_se),60,228,0.2631578947368421
+Benign,Low(concavity_se),132,228,0.5789473684210527
+Benign,High(concavity_se),57,228,0.25
+Benign,Low(concave points_se),129,228,0.5657894736842105
+Benign,High(concave points_se),54,228,0.23684210526315788
+Benign,Low(symmetry_se),85,228,0.37280701754385964
+Benign,High(symmetry_se),94,228,0.41228070175438597
+Benign,Low(fractal_dimension_se),111,228,0.4868421052631579
+Benign,High(fractal_dimension_se),73,228,0.3201754385964912
+Benign,Low(radius_worst),142,228,0.6228070175438597
+Benign,High(radius_worst),23,228,0.10087719298245613
+Benign,Low(texture_worst),130,228,0.5701754385964912
+Benign,High(texture_worst),54,228,0.23684210526315788
+Benign,Low(perimeter_worst),144,228,0.631578947368421
+Benign,High(perimeter_worst),21,228,0.09210526315789473
+Benign,Low(area_worst),141,228,0.618421052631579
+Benign,High(area_worst),22,228,0.09649122807017543
+Benign,Low(smoothness_worst),120,228,0.5263157894736842
+Benign,High(smoothness_worst),58,228,0.2543859649122807
+Benign,Low(compactness_worst),135,228,0.5921052631578947
+Benign,High(compactness_worst),46,228,0.20175438596491227
+Benign,Low(concavity_worst),142,228,0.6228070175438597
+Benign,High(concavity_worst),36,228,0.15789473684210525
+Benign,Low(concave points_worst),143,228,0.6271929824561403
+Benign,High(concave points_worst),23,228,0.10087719298245613
+Benign,Low(symmetry_worst),118,228,0.5175438596491229
+Benign,High(symmetry_worst),60,228,0.2631578947368421
+Benign,Low(fractal_dimension_worst),109,228,0.4780701754385965
+Benign,High(fractal_dimension_worst),65,228,0.2850877192982456
+Malignant,Low(radius_mean),7,136,0.051470588235294115
+Malignant,High(radius_mean),116,136,0.8529411764705882
+Malignant,Low(texture_mean),21,136,0.15441176470588236
+Malignant,High(texture_mean),94,136,0.6911764705882353
+Malignant,Low(perimeter_mean),7,136,0.051470588235294115
+Malignant,High(perimeter_mean),118,136,0.8676470588235294
+Malignant,Low(area_mean),7,136,0.051470588235294115
+Malignant,High(area_mean),116,136,0.8529411764705882
+Malignant,Low(smoothness_mean),25,136,0.18382352941176472
+Malignant,High(smoothness_mean),80,136,0.5882352941176471
+Malignant,Low(compactness_mean),11,136,0.08088235294117647
+Malignant,High(compactness_mean),103,136,0.7573529411764706
+Malignant,Low(concavity_mean),5,136,0.03676470588235294
+Malignant,High(concavity_mean),120,136,0.8823529411764706
+Malignant,Low(concave points_mean),3,136,0.022058823529411766
+Malignant,High(concave points_mean),125,136,0.9191176470588235
+Malignant,Low(symmetry_mean),24,136,0.17647058823529413
+Malignant,High(symmetry_mean),80,136,0.5882352941176471
+Malignant,Low(fractal_dimension_mean),52,136,0.38235294117647056
+Malignant,High(fractal_dimension_mean),51,136,0.375
+Malignant,Low(radius_se),17,136,0.125
+Malignant,High(radius_se),105,136,0.7720588235294118
+Malignant,Low(texture_se),54,136,0.39705882352941174
+Malignant,High(texture_se),55,136,0.40441176470588236
+Malignant,Low(perimeter_se),16,136,0.11764705882352941
+Malignant,High(perimeter_se),107,136,0.7867647058823529
+Malignant,Low(area_se),9,136,0.0661764705882353
+Malignant,High(area_se),114,136,0.8382352941176471
+Malignant,Low(smoothness_se),56,136,0.4117647058823529
+Malignant,High(smoothness_se),49,136,0.3602941176470588
+Malignant,Low(compactness_se),24,136,0.17647058823529413
+Malignant,High(compactness_se),86,136,0.6323529411764706
+Malignant,Low(concavity_se),14,136,0.10294117647058823
+Malignant,High(concavity_se),89,136,0.6544117647058824
+Malignant,Low(concave points_se),17,136,0.125
+Malignant,High(concave points_se),92,136,0.6764705882352942
+Malignant,Low(symmetry_se),61,136,0.4485294117647059
+Malignant,High(symmetry_se),52,136,0.38235294117647056
+Malignant,Low(fractal_dimension_se),35,136,0.25735294117647056
+Malignant,High(fractal_dimension_se),73,136,0.5367647058823529
+Malignant,Low(radius_worst),4,136,0.029411764705882353
+Malignant,High(radius_worst),123,136,0.9044117647058824
+Malignant,Low(texture_worst),16,136,0.11764705882352941
+Malignant,High(texture_worst),92,136,0.6764705882352942
+Malignant,Low(perimeter_worst),2,136,0.014705882352941176
+Malignant,High(perimeter_worst),125,136,0.9191176470588235
+Malignant,Low(area_worst),5,136,0.03676470588235294
+Malignant,High(area_worst),124,136,0.9117647058823529
+Malignant,Low(smoothness_worst),27,136,0.19852941176470587
+Malignant,High(smoothness_worst),88,136,0.6470588235294118
+Malignant,Low(compactness_worst),11,136,0.08088235294117647
+Malignant,High(compactness_worst),100,136,0.7352941176470589
+Malignant,Low(concavity_worst),4,136,0.029411764705882353
+Malignant,High(concavity_worst),110,136,0.8088235294117647
+Malignant,Low(concave points_worst),3,136,0.022058823529411766
+Malignant,High(concave points_worst),123,136,0.9044117647058824
+Malignant,Low(symmetry_worst),28,136,0.20588235294117646
+Malignant,High(symmetry_worst),86,136,0.6323529411764706
+Malignant,Low(fractal_dimension_worst),37,136,0.27205882352941174
+Malignant,High(fractal_dimension_worst),81,136,0.5955882352941176
