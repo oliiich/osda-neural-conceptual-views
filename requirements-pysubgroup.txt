@@ -1,0 +1,2 @@
+# Optional subgroup package; recommended with Python 3.10+
+pysubgroup>=0.7.7
