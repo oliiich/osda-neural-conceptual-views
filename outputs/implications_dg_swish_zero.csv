@@ -1,0 +1,101 @@
+﻿premise,conclusion,support_count,support
+neuron_1>,"neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_14>",232,0.6373626373626373
+neuron_2>,"neuron_1>, neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_14>",229,0.6291208791208791
+neuron_3>,neuron_14>,234,0.6428571428571429
+neuron_4>,"neuron_3>, neuron_12>, neuron_13>, neuron_14>, neuron_15>",232,0.6373626373626373
+neuron_7>,"neuron_6>, neuron_8>, neuron_10>",139,0.38186813186813184
+"neuron_5>, neuron_8>",neuron_10>,13,0.03571428571428571
+neuron_9>,neuron_14>,234,0.6428571428571429
+"neuron_6>, neuron_10>",neuron_8>,140,0.38461538461538464
+neuron_11>,"neuron_5>, neuron_12>, neuron_14>",233,0.6401098901098901
+"neuron_5>, neuron_12>","neuron_11>, neuron_14>",233,0.6401098901098901
+neuron_13>,"neuron_12>, neuron_14>",233,0.6401098901098901
+"neuron_3>, neuron_9>, neuron_14>",neuron_5>,232,0.6373626373626373
+"neuron_5>, neuron_9>, neuron_14>",neuron_3>,232,0.6373626373626373
+"neuron_8>, neuron_9>, neuron_14>",neuron_10>,12,0.03296703296703297
+"neuron_3>, neuron_10>, neuron_14>",neuron_5>,12,0.03296703296703297
+"neuron_9>, neuron_12>, neuron_14>","neuron_3>, neuron_5>, neuron_11>",231,0.6346153846153846
+"neuron_10>, neuron_12>, neuron_14>","neuron_5>, neuron_11>",12,0.03296703296703297
+"neuron_3>, neuron_12>, neuron_13>, neuron_14>","neuron_4>, neuron_15>",232,0.6373626373626373
+"neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_14>",neuron_1>,232,0.6373626373626373
+neuron_15>,neuron_14>,234,0.6428571428571429
+"neuron_5>, neuron_14>, neuron_15>",neuron_3>,232,0.6373626373626373
+"neuron_9>, neuron_14>, neuron_15>","neuron_3>, neuron_5>",231,0.6346153846153846
+"neuron_12>, neuron_14>, neuron_15>","neuron_3>, neuron_4>, neuron_13>",232,0.6373626373626373
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>",neuron_9>,228,0.6263736263736264
+neuron_16>,"neuron_6>, neuron_7>, neuron_8>, neuron_10>",136,0.37362637362637363
+"neuron_3>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_16>",neuron_9>,6,0.016483516483516484
+"neuron_1>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_16>",neuron_2>,5,0.013736263736263736
+neuron_1<=,"neuron_6>, neuron_8>, neuron_2<=",132,0.3626373626373626
+"neuron_6>, neuron_2<=",neuron_8>,134,0.36813186813186816
+"neuron_8>, neuron_2<=",neuron_6>,134,0.36813186813186816
+"neuron_10>, neuron_2<=","neuron_6>, neuron_7>, neuron_8>",133,0.36538461538461536
+"neuron_5>, neuron_14>, neuron_2<=",neuron_3>,5,0.013736263736263736
+"neuron_12>, neuron_14>, neuron_2<=",neuron_3>,5,0.013736263736263736
+"neuron_3>, neuron_4>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_2<=",neuron_16<=,4,0.01098901098901099
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_2<=","neuron_1<=, neuron_4<=, neuron_13<=",131,0.3598901098901099
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_1<=, neuron_2<=","neuron_16>, neuron_4<=, neuron_13<=",131,0.3598901098901099
+"neuron_6>, neuron_8>, neuron_14>, neuron_15>, neuron_1<=, neuron_2<=",neuron_11<=,3,0.008241758241758242
+neuron_3<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_4<=",130,0.35714285714285715
+neuron_4<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>",132,0.3626373626373626
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_12>, neuron_16>, neuron_4<=",neuron_15<=,3,0.008241758241758242
+"neuron_6>, neuron_7>, neuron_8>, neuron_9>, neuron_10>, neuron_14>, neuron_16>, neuron_4<=","neuron_1<=, neuron_2<=, neuron_13<=",4,0.01098901098901099
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_15>, neuron_16>, neuron_4<=","neuron_1<=, neuron_2<=, neuron_11<=, neuron_12<=, neuron_13<=",2,0.005494505494505495
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_3<=, neuron_4<=","neuron_9<=, neuron_15<=",2,0.005494505494505495
+neuron_5<=,"neuron_6>, neuron_8>, neuron_1<=, neuron_2<=, neuron_11<=",129,0.3543956043956044
+neuron_6<=,"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",222,0.6098901098901099
+neuron_7<=,"neuron_3>, neuron_4>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_16<=",225,0.6181318681318682
+neuron_8<=,"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",222,0.6098901098901099
+neuron_9<=,"neuron_6>, neuron_8>",130,0.35714285714285715
+"neuron_6>, neuron_8>, neuron_10>, neuron_9<=",neuron_7>,129,0.3543956043956044
+"neuron_3>, neuron_6>, neuron_8>, neuron_14>, neuron_9<=","neuron_4>, neuron_12>, neuron_13>, neuron_15>, neuron_2<=, neuron_16<=",2,0.005494505494505495
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_9<=","neuron_1>, neuron_11>, neuron_12>, neuron_13>",2,0.005494505494505495
+"neuron_6>, neuron_7>, neuron_8>, neuron_9>, neuron_10>, neuron_14>, neuron_9<=","neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_15>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=, neuron_16<=",0,0.0
+"neuron_6>, neuron_8>, neuron_12>, neuron_14>, neuron_9<=",neuron_13>,3,0.008241758241758242
+"neuron_1>, neuron_2>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_9<=","neuron_16>, neuron_3<=, neuron_4<=, neuron_15<=",1,0.0027472527472527475
+"neuron_6>, neuron_8>, neuron_14>, neuron_15>, neuron_9<=",neuron_2<=,3,0.008241758241758242
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_9<=","neuron_3<=, neuron_4<=",128,0.3516483516483517
+"neuron_6>, neuron_8>, neuron_1<=, neuron_2<=, neuron_9<=",neuron_11<=,128,0.3516483516483517
+neuron_10<=,"neuron_3>, neuron_4>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",222,0.6098901098901099
+neuron_11<=,"neuron_6>, neuron_8>, neuron_1<=, neuron_2<=",131,0.3598901098901099
+"neuron_6>, neuron_8>, neuron_12>, neuron_1<=, neuron_2<=, neuron_11<=","neuron_5<=, neuron_9<=",2,0.005494505494505495
+"neuron_3>, neuron_6>, neuron_8>, neuron_14>, neuron_1<=, neuron_2<=, neuron_11<=",neuron_15>,2,0.005494505494505495
+"neuron_6>, neuron_8>, neuron_14>, neuron_15>, neuron_1<=, neuron_2<=, neuron_5<=, neuron_11<=",neuron_9<=,2,0.005494505494505495
+"neuron_6>, neuron_8>, neuron_14>, neuron_1<=, neuron_2<=, neuron_9<=, neuron_11<=",neuron_5<=,3,0.008241758241758242
+neuron_12<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=, neuron_11<=, neuron_13<=",129,0.3543956043956044
+neuron_13<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=",131,0.3598901098901099
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_13<=",neuron_11<=,129,0.3543956043956044
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=, neuron_11<=, neuron_13<=",neuron_12<=,2,0.005494505494505495
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=, neuron_11<=, neuron_13<=",neuron_12<=,5,0.013736263736263736
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=, neuron_5<=, neuron_11<=, neuron_13<=",neuron_3<=,128,0.3516483516483517
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_11<=, neuron_12<=, neuron_13<=",neuron_5<=,4,0.01098901098901099
+"neuron_6>, neuron_7>, neuron_8>, neuron_9>, neuron_10>, neuron_14>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_11<=, neuron_12<=, neuron_13<=",neuron_15<=,2,0.005494505494505495
+neuron_14<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_9<=, neuron_11<=, neuron_13<=, neuron_15<=",125,0.3434065934065934
+neuron_15<=,"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_4<=",130,0.35714285714285715
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_16>, neuron_4<=, neuron_15<=","neuron_11>, neuron_12>",2,0.005494505494505495
+"neuron_1>, neuron_2>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_16>, neuron_4<=, neuron_15<=","neuron_3<=, neuron_9<=",1,0.0027472527472527475
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_12>, neuron_16>, neuron_3<=, neuron_4<=, neuron_15<=",neuron_9<=,2,0.005494505494505495
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_4<=, neuron_11<=, neuron_13<=, neuron_15<=",neuron_3<=,128,0.3516483516483517
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_12>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_13<=, neuron_15<=",neuron_14<=,1,0.0027472527472527475
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_15<=",neuron_14<=,1,0.0027472527472527475
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_15>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_15<=","neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_14<=, neuron_16<=",0,0.0
+"neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=","neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_16<=",0,0.0
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_12>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=","neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_13>, neuron_14>, neuron_15>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_16<=",0,0.0
+"neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_14>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=","neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_15>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_16<=",0,0.0
+neuron_16<=,"neuron_3>, neuron_4>, neuron_12>, neuron_13>, neuron_14>, neuron_15>",228,0.6263736263736264
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_16>, neuron_16<=","neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_6<=, neuron_7<=, neuron_8<=, neuron_9<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_2<=, neuron_16<=","neuron_6>, neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_6<=, neuron_7<=, neuron_8<=, neuron_9<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",neuron_9>,224,0.6153846153846154
+"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_6>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",neuron_2>,2,0.005494505494505495
+"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=",neuron_2>,3,0.008241758241758242
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_6>, neuron_7>, neuron_8>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_16<=","neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_6<=, neuron_8<=, neuron_9<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_3>, neuron_4>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_2<=, neuron_7<=, neuron_16<=",neuron_10<=,2,0.005494505494505495
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_6>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_6<=, neuron_7<=, neuron_16<=","neuron_7>, neuron_8>, neuron_10>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_8<=, neuron_9<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_6>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_8<=, neuron_16<=",neuron_10<=,1,0.0027472527472527475
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_8<=, neuron_16<=",neuron_6<=,1,0.0027472527472527475
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_8>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_16<=","neuron_6>, neuron_7>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_10<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_3>, neuron_4>, neuron_8>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_10<=, neuron_16<=","neuron_6>, neuron_1<=, neuron_2<=, neuron_5<=, neuron_9<=, neuron_11<=",1,0.0027472527472527475
+"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_7<=, neuron_10<=, neuron_16<=",neuron_8<=,221,0.6071428571428571
+"neuron_1>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_2<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_16<=",neuron_6<=,1,0.0027472527472527475
+"neuron_1>, neuron_2>, neuron_3>, neuron_4>, neuron_5>, neuron_9>, neuron_10>, neuron_11>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_6<=, neuron_7<=, neuron_8<=, neuron_10<=, neuron_16<=","neuron_6>, neuron_7>, neuron_8>, neuron_16>, neuron_1<=, neuron_2<=, neuron_3<=, neuron_4<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_12<=, neuron_13<=, neuron_14<=, neuron_15<=",0,0.0
+"neuron_3>, neuron_4>, neuron_6>, neuron_8>, neuron_12>, neuron_13>, neuron_14>, neuron_15>, neuron_1<=, neuron_2<=, neuron_5<=, neuron_9<=, neuron_11<=, neuron_16<=","neuron_7<=, neuron_10<=",1,0.0027472527472527475

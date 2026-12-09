@@ -1,0 +1,9 @@
+parent_concept_id,child_concept_id,edge_weight_abs_delta_p_malignant_fit,p_malignant_parent_fit,p_malignant_child_fit,extent_retention_child_over_parent,edge_weight_definition
+5,8,0.0,0.0,0.0,0.9956896551724138,abs(p_malignant_child_fit - p_malignant_parent_fit)
+5,15,0.0,0.0,0.0,0.9913793103448276,abs(p_malignant_child_fit - p_malignant_parent_fit)
+5,17,0.0,0.0,0.0,0.9913793103448276,abs(p_malignant_child_fit - p_malignant_parent_fit)
+138,148,5.696058327631093e-05,0.9924812030075187,0.9924242424242424,0.9924812030075187,abs(p_malignant_child_fit - p_malignant_parent_fit)
+117,131,0.007184628237259849,0.9777777777777777,0.9849624060150376,0.9851851851851852,abs(p_malignant_child_fit - p_malignant_parent_fit)
+117,132,0.014703425229740996,0.9777777777777777,0.9924812030075187,0.9851851851851852,abs(p_malignant_child_fit - p_malignant_parent_fit)
+117,122,0.007296849087893853,0.9777777777777777,0.9850746268656716,0.9925925925925926,abs(p_malignant_child_fit - p_malignant_parent_fit)
+125,132,0.007406576141847143,0.9850746268656716,0.9924812030075187,0.9925373134328358,abs(p_malignant_child_fit - p_malignant_parent_fit)
